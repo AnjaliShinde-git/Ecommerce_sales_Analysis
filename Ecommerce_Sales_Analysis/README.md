@@ -66,3 +66,4 @@ After running `main.py`, check:
 
 ## Learning note
 The sample dataset is intentionally small and contains a few data-quality issues for practice. For a portfolio project, explain that it is a self-created practice dataset and do not describe it as confidential company data.
+project updated.
